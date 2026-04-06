@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{Performance and Energy Comparison of Scheduling Algorithms}
+\label{tab:results}
+\begin{tabular}{lcccccc}
+\toprule
+Algorithm & Avg WT & Avg RT & Energy & Miss Rate & Queue Var \\
+\midrule
+FCFS & 951.9 & 951.9 & 400602 & 98.8\% & 8535.8 \\
+SJF & 545.7 & 545.7 & 400602 & 86.2\% & 5395.0 \\
+SRTF & 543.6 & 541.6 & 405828 & 85.9\% & 5327.7 \\
+Round Robin & 939.0 & 504.6 & 400602 & 99.1\% & 6558.7 \\
+Priority (NP) & 924.9 & 924.9 & 400602 & 97.3\% & 4735.2 \\
+Priority (P) & 935.7 & 896.9 & 405828 & 97.1\% & 4754.8 \\
+Multilevel Queue & 1053.1 & 833.9 & 400602 & 97.7\% & 4402.9 \\
+MLFQ & 1008.1 & 278.0 & 400612 & 99.4\% & 8894.9 \\
+EDF & 918.1 & 911.1 & 405828 & 98.8\% & 7623.4 \\
+RMS & 899.6 & 866.1 & 405828 & 95.0\% & 4309.3 \\
+Hybrid Adaptive & 618.7 & 612.6 & 362802 & 97.7\% & 8334.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
